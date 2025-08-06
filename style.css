@@ -1,0 +1,30 @@
+/* Estilos personalizados para la presentación */
+body {
+    /* Aplicando la nueva fuente Poppins con un peso ligero por defecto */
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+}
+
+/* Mantiene la relación de aspecto 16:9 para las diapositivas */
+.slide {
+    width: 1280px !important; /* Ancho fijo para la diapositiva */
+    height: 720px !important; /* Alto fijo para la diapositiva (relación 16:9) */
+    flex-shrink: 0; /* Evita que la diapositiva se encoja */
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    /* Por defecto, las diapositivas están ocultas */
+    display: none;
+    /* Se necesita posicionamiento relativo para el logo en la diapositiva de título */
+    position: relative;
+    overflow: hidden; /* Asegura que el contenido que se desborde sea recortado */
+}
+
+/* La diapositiva activa se mostrará como flexbox para mantener el centrado vertical */
+.active-slide {
+    display: flex;
+}
+
+/* Clase para el texto vertical */
+.vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}

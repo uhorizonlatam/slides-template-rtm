@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla de Presentación Interactiva</title>
+    <!-- Inclusión de Tailwind CSS desde CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Importación de la nueva fuente Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;700&display=swap" rel="stylesheet">
+    <!-- Enlace a style.css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen">
+
+    <!-- Contenedor principal de la presentación -->
+    <main class="w-[1280px] mx-auto">
+
+        <!-- DIAPOSITIVA 1: TÍTULO (NUEVO DISEÑO) -->
+        <section class="slide rounded-xl overflow-hidden bg-blue-700">
+            <div class="w-full h-full flex">
+                <!-- Columna Izquierda (Azul) -->
+                <div class="w-1/2 text-white flex flex-col py-6 sm:py-8 pr-6 sm:pr-8 pl-10 sm:pl-16">
+                    <!-- Contenido principal que crece para empujar el pie de página hacia abajo -->
+                    <div class="flex-grow flex items-center">
+                        <!-- Contenedor del título, subtítulo y fecha -->
+                        <div>
+                            <h1 class="text-3xl lg:text-4xl">Titulo</h1>
+                            <p class="text-lg lg:text-xl mt-4 text-blue-200">Subtitulo</p>
+                            <p class="text-xs text-blue-200 mt-2">18 de Julio de 2025</p>
+                        </div>
+                    </div>
+                    <!-- Contenido Inferior: Logo -->
+                    <div>
+                        <div class="flex items-end -ml-10">
+                             <img src="https://rtm.com.pe/wp-content/uploads/2025/07/Logo-blanco.png"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/300x100/ffffff/000000?text=Logo';"
+                                 alt="Logo de la empresa"
+                                 class="h-32">
+                        </div>
+                    </div>
+                </div>
+                <!-- Columna Derecha (Imagen) -->
+                <div class="w-1/2 relative">
+                     <img src="https://img.freepik.com/fotos-gratis/conceito-de-homens-de-negocios-de-aperto-de-mao_53876-31214.jpg" alt="Apretón de manos de negocios" class="absolute inset-0 w-full h-full object-cover">
+                     <div class="absolute inset-0 flex items-end justify-end p-6">
+                        <p class="text-white text-xl bg-black bg-opacity-40 p-3 rounded-md text-right">
+                            Transformando Empresas<br>Para Transformar Países
+                        </p>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIAPOSITIVA 2: SECCIÓN CON IMAGEN -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Título de la Sección</h2>
+            </header>
+            <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="flex flex-col">
+                    <p class="text-gray-700 text-base mb-4">
+                        Este es el cuadro de texto principal donde puedes desarrollar el contenido de la sección. Se puede expandir según sea necesario.
+                    </p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                        <li>Primer punto clave de la sección.</li>
+                        <li>Segundo punto con información relevante.</li>
+                        <li>Tercer punto para detallar otro aspecto.</li>
+                        <li>Cuarto punto de la lista.</li>
+                    </ul>
+                </article>
+                <aside class="flex justify-center items-center bg-gray-100 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2940&auto=format=fit&crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Imagen descriptiva de la sección" class="object-cover h-full w-full">
+                </aside>
+            </div>
+            <!-- Pie de página con logo a la izquierda y texto a la derecha -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" 
+                         alt="Logo de la empresa" 
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Prueba  de pie de página.</p>
+                </div>
+                <p class="text-sm text-gray-400">2</p>
+            </footer>
+        </section>
+        <!-- DIAPOSITIVA 3: CONCLUSIÓN -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Conclusión y Puntos Clave</h2>
+            </header>
+            <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article>
+                    <h3 class="text-lg text-gray-700 mb-4">Resumen de Puntos Clave</h3>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-3 text-base">
+                        <li><strong>Punto Clave 1:</strong> Breve descripción del primer punto principal.</li>
+                        <li><strong>Punto Clave 2:</strong> Síntesis de la segunda idea importante.</li>
+                        <li><strong>Punto Clave 3:</strong> Resumen del tercer concepto fundamental.</li>
+                    </ul>
+                </article>
+                <aside class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h3 class="text-lg text-gray-700 mb-4">Comentarios y Preguntas</h3>
+                    <p class="text-gray-700 text-base">
+                        Este espacio está destinado para las preguntas de la audiencia, comentarios adicionales o los siguientes pasos a seguir.
+                    </p>
+                </aside>
+            </div>
+            <!-- Pie de página con logo a la izquierda y texto a la derecha -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" 
+                         alt="Logo de la empresa" 
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Nota de pie de página.</p>
+                </div>
+                <p class="text-sm text-gray-400">3</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 4: DATOS CLAVE -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Datos Clave y Métricas</h2>
+            </header>
+            <div class="flex-grow flex flex-col justify-center items-center text-center">
+                <p class="text-gray-700 text-lg mb-8 max-w-3xl">
+                    Aquí presentamos las métricas más importantes que reflejan nuestro progreso y los resultados obtenidos.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
+                    <!-- Tarjeta de Dato Clave 1 -->
+                    <div class="bg-blue-50 p-6 rounded-lg shadow-md">
+                        <p class="text-4xl font-bold text-blue-700 mb-2">120%</p>
+                        <p class="text-gray-700 text-base">Crecimiento Anual</p>
+                    </div>
+                    <!-- Tarjeta de Dato Clave 2 -->
+                    <div class="bg-blue-50 p-6 rounded-lg shadow-md">
+                        <p class="text-4xl font-bold text-blue-700 mb-2">$1.5M</p>
+                        <p class="text-gray-700 text-base">Ingresos Trimestrales</p>
+                    </div>
+                    <!-- Tarjeta de Dato Clave 3 -->
+                    <div class="bg-blue-50 p-6 rounded-lg shadow-md">
+                        <p class="text-4xl font-bold text-blue-700 mb-2">95%</p>
+                        <p class="text-gray-700 text-base">Satisfacción del Cliente</p>
+                    </div>
+                    <!-- Tarjeta de Dato Clave 4 -->
+                    <div class="bg-blue-50 p-6 rounded-lg shadow-md">
+                        <p class="text-4xl font-bold text-blue-700 mb-2">15+</p>
+                        <p class="text-gray-700 text-base">Proyectos Completados</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Datos Clave.</p>
+                </div>
+                <p class="text-sm text-gray-400">4</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 5: PROCESO DE 3 PASOS -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Nuestro Proceso en 3 Pasos</h2>
+            </header>
+            <div class="flex-grow flex flex-col justify-center items-center text-center">
+                <p class="text-gray-700 text-lg mb-10 max-w-3xl">
+                    Descubre cómo transformamos ideas en resultados a través de un enfoque claro y estructurado.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+                    <!-- Paso 1 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <div class="w-16 h-16 flex items-center justify-center bg-blue-700 text-white rounded-full text-2xl font-bold mb-4">1</div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Planificación Estratégica</h3>
+                        <p class="text-gray-700 text-base">Definimos objetivos claros y diseñamos la hoja de ruta para el éxito.</p>
+                    </div>
+                    <!-- Paso 2 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <div class="w-16 h-16 flex items-center justify-center bg-blue-700 text-white rounded-full text-2xl font-bold mb-4">2</div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Ejecución y Desarrollo</h3>
+                        <p class="text-gray-700 text-base">Implementamos las soluciones con agilidad y eficiencia, manteniendo la calidad.</p>
+                    </div>
+                    <!-- Paso 3 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <div class="w-16 h-16 flex items-center justify-center bg-blue-700 text-white rounded-full text-2xl font-bold mb-4">3</div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Optimización y Crecimiento</h3>
+                        <p class="text-gray-700 text-base">Analizamos resultados, optimizamos procesos y buscamos nuevas oportunidades.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Proceso.</p>
+                </div>
+                <p class="text-sm text-gray-400">5</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 6: COMPARACIÓN (2 COLUMNAS) -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Comparación: Enfoque A vs. Enfoque B</h2>
+            </header>
+            <div class="flex-grow flex flex-col justify-center items-center text-center">
+                <p class="text-gray-700 text-lg mb-10 max-w-3xl">
+                    Analizamos dos perspectivas diferentes para ayudarte a tomar la mejor decisión.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
+                    <!-- Columna 1: Enfoque A -->
+                    <div class="flex flex-col p-6 bg-blue-50 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Enfoque A</h3>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base text-left">
+                            <li>Característica principal del Enfoque A.</li>
+                            <li>Ventaja clave de esta opción.</li>
+                            <li>Consideración importante para el Enfoque A.</li>
+                            <li>Beneficio adicional.</li>
+                        </ul>
+                    </div>
+                    <!-- Columna 2: Enfoque B -->
+                    <div class="flex flex-col p-6 bg-green-50 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Enfoque B</h3>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base text-left">
+                            <li>Característica principal del Enfoque B.</li>
+                            <li>Ventaja clave de esta alternativa.</li>
+                            <li>Consideración importante para el Enfoque B.</li>
+                            <li>Beneficio adicional.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Comparación.</p>
+                </div>
+                <p class="text-sm text-gray-400">6</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 7: IMPACTO Y RECOMENDACIONES -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Impacto y Recomendaciones Clave</h2>
+            </header>
+            <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Sección de Hallazgos Clave -->
+                <article class="flex flex-col p-6 bg-blue-50 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Hallazgos Clave</h3>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                        <li>Identificamos una oportunidad significativa en el mercado emergente.</li>
+                        <li>La eficiencia operativa puede mejorarse en un 15% con nuevas herramientas.</li>
+                        <li>La satisfacción del cliente ha aumentado un 10% tras la última campaña.</li>
+                    </ul>
+                </article>
+                <!-- Sección de Recomendaciones -->
+                <aside class="flex flex-col p-6 bg-green-50 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Nuestras Recomendaciones</h3>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                        <li>Invertir en investigación y desarrollo para nuevas soluciones.</li>
+                        <li>Implementar un programa de capacitación continua para el personal.</li>
+                        <li>Fortalecer la presencia digital a través de nuevas estrategias de marketing.</li>
+                    </ul>
+                </aside>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Impacto y Recomendaciones.</p>
+                </div>
+                <p class="text-sm text-gray-400">7</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 8: CITA DESTACADA -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-blue-700 text-white rounded-xl">
+            <div class="max-w-4xl mx-auto flex-grow flex items-center justify-center text-center">
+                <div>
+                    <p class="text-4xl lg:text-5xl font-bold italic mb-6 leading-tight">
+                        "El éxito no es definitivo, el fracaso no es fatal: es el coraje de continuar lo que cuenta."
+                    </p>
+                    <p class="text-xl lg:text-2xl font-semibold text-blue-200">- Winston Churchill</p>
+                    <p class="text-lg text-blue-300">Ex Primer Ministro del Reino Unido</p>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/Logo-blanco.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-blue-300">Diapositiva de Cita.</p>
+                </div>
+                <p class="text-sm text-blue-300">8</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 9: AGENDA/CONTENIDO -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Agenda de la Presentación</h2>
+            </header>
+            <div class="flex-grow flex flex-col justify-center">
+                <ol class="list-decimal list-outside pl-6 text-gray-700 space-y-4 text-lg">
+                    <li>
+                        <span class="font-semibold text-blue-700">Introducción:</span> Breve resumen de los objetivos.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-blue-700">Análisis de Datos Clave:</span> Métricas y tendencias importantes.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-blue-700">Nuestro Proceso:</span> Cómo trabajamos en 3 pasos.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-blue-700">Comparativas:</span> Enfoques y soluciones.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-blue-700">Impacto y Recomendaciones:</span> Hallazgos y próximos pasos.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-blue-700">Estudio de Caso:</span> Ejemplo práctico de éxito.
+                    </li>
+                    <li>
+                        <span class="font-semibold text-blue-700">Sesión de Preguntas y Respuestas:</span> Abierto a sus inquietudes.
+                    </li>
+                </ol>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Agenda.</p>
+                </div>
+                <p class="text-sm text-gray-400">9</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 10: PROBLEMA-SOLUCIÓN-BENEFICIO -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Problema, Solución y Beneficios</h2>
+            </header>
+            <div class="flex-grow grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Sección Problema -->
+                <div class="flex flex-col p-6 bg-red-50 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-red-700 mb-4">Problema</h3>
+                    <p class="text-gray-700 text-base">
+                        Muchos negocios enfrentan desafíos en la gestión de datos y la toma de decisiones estratégicas.
+                    </p>
+                </div>
+                <!-- Sección Solución -->
+                <div class="flex flex-col p-6 bg-blue-50 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-4">Solución</h3>
+                    <p class="text-gray-700 text-base">
+                        Nuestra plataforma integral ofrece herramientas avanzadas para el análisis y la visualización de datos.
+                    </p>
+                </div>
+                <!-- Sección Beneficios -->
+                <div class="flex flex-col p-6 bg-green-50 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-green-700 mb-4">Beneficios</h3>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                        <li>Optimización de procesos.</li>
+                        <li>Reducción de costos operativos.</li>
+                        <li>Mejora en la toma de decisiones.</li>
+                        <li>Aumento de la productividad.</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Problema-Solución-Beneficio.</p>
+                </div>
+                <p class="text-sm text-gray-400">10</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 11: LÍNEA DE TIEMPO/HITOS -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Nuestra Línea de Tiempo y Hitos</h2>
+            </header>
+            <div class="flex-grow flex flex-col justify-center items-center">
+                <p class="text-gray-700 text-lg mb-10 max-w-3xl text-center">
+                    Un recorrido por los momentos clave que han marcado nuestro camino y logros.
+                </p>
+                <div class="relative w-full">
+                    <!-- Línea de tiempo central -->
+                    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-blue-300"></div>
+                    
+                    <!-- Hito 1 -->
+                    <div class="flex items-center w-full mb-8">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-xl font-semibold text-blue-700">2020: Fundación</h3>
+                            <p class="text-gray-700 text-base">Inicio de operaciones y establecimiento de la visión.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8"></div>
+                    </div>
+
+                    <!-- Hito 2 -->
+                    <div class="flex items-center w-full mb-8">
+                        <div class="w-1/2 pr-8"></div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <h3 class="text-xl font-semibold text-blue-700">2022: Expansión Regional</h3>
+                            <p class="text-gray-700 text-base">Apertura de nuevas oficinas en mercados clave.</p>
+                        </div>
+                    </div>
+
+                    <!-- Hito 3 -->
+                    <div class="flex items-center w-full mb-8">
+                        <div class="w-1/2 pr-8 text-right">
+                            <h3 class="text-xl font-semibold text-blue-700">2024: Innovación Tecnológica</h3>
+                            <p class="text-gray-700 text-base">Lanzamiento de nuestra plataforma de IA.</p>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8"></div>
+                    </div>
+
+                    <!-- Hito 4 -->
+                    <div class="flex items-center w-full">
+                        <div class="w-1/2 pr-8"></div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <h3 class="text-xl font-semibold text-blue-700">2025: Futuro y Visión</h3>
+                            <p class="text-gray-700 text-base">Proyecciones y próximos objetivos estratégicos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Línea de Tiempo.</p>
+                </div>
+                <p class="text-sm text-gray-400">11</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 12: EQUIPO/PERFILES -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Conoce a Nuestro Equipo</h2>
+            </header>
+            <div class="flex-grow flex flex-col justify-center items-center text-center">
+                <p class="text-gray-700 text-lg mb-10 max-w-3xl">
+                    Un grupo de profesionales apasionados y dedicados a alcanzar la excelencia.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 w-full">
+                    <!-- Perfil 1 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Juan Pérez</h3>
+                        <p class="text-blue-700 text-base mb-2">CEO & Fundador</p>
+                        <p class="text-gray-700 text-sm">Líder visionario con más de 20 años de experiencia en la industria.</p>
+                    </div>
+                    <!-- Perfil 2 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">María García</h3>
+                        <p class="text-blue-700 text-base mb-2">Directora de Operaciones</p>
+                        <p class="text-gray-700 text-sm">Experta en optimización de procesos y eficiencia operativa.</p>
+                    </div>
+                    <!-- Perfil 3 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Carlos Sánchez</h3>
+                        <p class="text-blue-700 text-base mb-2">Jefe de Tecnología</p>
+                        <p class="text-gray-700 text-sm">Innovador tecnológico al frente de nuestras soluciones de vanguardia.</p>
+                    </div>
+                    <!-- Perfil 4 -->
+                    <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                        <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-1">Ana López</h3>
+                        <p class="text-blue-700 text-base mb-2">Directora de Marketing</p>
+                        <p class="text-gray-700 text-sm">Estratega de marketing con un enfoque en el crecimiento y la marca.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Equipo.</p>
+                </div>
+                <p class="text-sm text-gray-400">12</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 13: PREGUNTAS Y RESPUESTAS -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-blue-700 text-white rounded-xl">
+            <div class="max-w-4xl mx-auto flex-grow flex items-center justify-center text-center">
+                <div>
+                    <h2 class="text-5xl lg:text-6xl font-bold mb-8">Preguntas y Respuestas</h2>
+                    <p class="text-xl lg:text-2xl text-blue-200">
+                        ¡Gracias por su atención! Estamos listos para responder a sus preguntas.
+                    </p>
+                    <p class="text-lg text-blue-300 mt-4">
+                        Por favor, levante la mano o utilice el chat para sus consultas.
+                    </p>
+                </div>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/Logo-blanco.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-blue-300">Diapositiva de Q&A.</p>
+                </div>
+                <p class="text-sm text-blue-300">13</p>
+            </footer>
+        </section>
+
+        <!-- DIAPOSITIVA 14: GRÁFICO Y ANÁLISIS -->
+        <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+            <header>
+                <h2 class="text-[28px] text-[#195ecd] mb-8">Análisis de Datos y Gráficos</h2>
+            </header>
+            <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Área para el Gráfico -->
+                <div class="flex items-center justify-center bg-gray-100 rounded-lg overflow-hidden border border-gray-300 p-4">
+                    <img src="https://placehold.co/400x300/e0e0e0/000000?text=Gráfico+Aquí" alt="Placeholder de Gráfico" class="max-w-full h-auto">
+                </div>
+                <!-- Bloque de Análisis -->
+                <article class="flex flex-col">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Conclusiones del Análisis</h3>
+                    <p class="text-gray-700 text-base mb-4">
+                        Este gráfico muestra una tendencia clara en el crecimiento de nuestras ventas durante el último trimestre. La implementación de nuevas estrategias de marketing ha tenido un impacto positivo significativo.
+                    </p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                        <li>Aumento del 25% en la adquisición de nuevos clientes.</li>
+                        <li>Reducción del 10% en los costos de marketing por conversión.</li>
+                        <li>Mejora en la retención de clientes en un 5%.</li>
+                    </ul>
+                </article>
+            </div>
+            <!-- Pie de página -->
+            <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png"
+                         onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';"
+                         alt="Logo de la empresa"
+                         class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Gráfico y Análisis.</p>
+                </div>
+                <p class="text-sm text-gray-400">14</p>
+            </footer>
+        </section>
+    </main>
+
+    <!-- DIAPOSITIVA 15: CONCEPTOS DE IA -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">La Inteligencia Artificial: una evolución en la forma de pensar, decidir y operar en las empresas y la sociedad</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Impulsada por el avance de nuevas capacidades tecnológicas</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>La IA ha pasado de ser una promesa futura a una realidad transformadora gracias al desarrollo de:</li>
+                    <ul class="list-none ml-4 space-y-2">
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=AI" alt="Icono AI" class="inline-block mr-2 w-8 h-8">Algoritmos más potentes</li>
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=Data" alt="Icono Data" class="inline-block mr-2 w-8 h-8">Crecimiento exponencial de los datos (big data)</li>
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=GPU" alt="Icono GPU" class="inline-block mr-2 w-8 h-8">Aumento en la capacidad de cómputo (GPUs/TPUs)</li>
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=Arch" alt="Icono Arquitectura" class="inline-block mr-2 w-8 h-8">Nuevas arquitecturas (redes neuronales profundas, transformers)</li>
+                    </ul>
+                </ul>
+            </article>
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Produce cambios en procesos, productos y modelos de negocios</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>Automatización inteligente: procesos más eficientes, autónomos y escalables</li>
+                    <li>Nuevas soluciones personalizadas: servicios más relevantes gracias a la analítica avanzada y modelos generativos</li>
+                    <li>Modelos disruptivos de negocio: como asistentes virtuales, recomendaciones hiperpersonalizadas, generación automática de contenido, etc.</li>
+                </ul>
+            </article>
+            <aside class="flex flex-col items-center justify-center p-4 bg-gray-50 rounded-lg shadow-inner">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">IA Convencional vs IA Generativa</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base mb-4">
+                    <li>IA Convencional: Analiza datos, encuentra patrones, predice resultados</li>
+                    <li>IA Generativa: Crea nuevos contenidos (texto, imagen, audio, código, etc.) a partir de datos</li>
+                </ul>
+                <img src="https://placehold.co/300x200/e0e0e0/000000?text=Balanza+IA" alt="Balanza IA" class="max-w-full h-auto">
+            </aside>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Conceptos de IA.</p>
+            </div>
+            <p class="text-sm text-gray-400">15</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 16: OBJETIVOS Y ALCANCE DEL PROYECTO -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Identificar oportunidades estratégicas de aplicación de Inteligencia Artificial y desarrollar capacidades iniciales para su aprovechamiento</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Objetivos del Proyecto</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>Desarrollar capacidades iniciales para el uso efectivo de Inteligencia Artificial
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>Brindar comprensión clara sobre las diferencias entre IA Convencional (predictiva) e IA Generativa.</li>
+                            <li>Capacitar a la Alta Dirección y Mandos Medios (o equipos clave) sobre el aprovechamiento de la IA aplicables a su trabajo diario</li>
+                            <li>Fomentar el uso de buenas prácticas y prompts efectivos para mejorar la productividad individual y de equipo.</li>
+                        </ul>
+                    </li>
+                    <li>Identificar oportunidades estratégicas de aplicación de Inteligencia Artificial
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>Explorar casos de uso de IA Convencional y Generativa relevantes para la cadena de valor de la organización</li>
+                            <li>Mapear oportunidades a partir de la Cadena de Valor y/o Customer Journey Map</li>
+                            <li>Identificar puntos críticos donde la IA pueda generar eficiencia, reducir costos o mejorar la toma de decisiones.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </article>
+            <aside class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Alcance del Proyecto</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-sm">
+                    <li>3 horas de capacitación y 6 horas de taller</li>
+                    <li>Aplicación de encuesta a participantes para conocer nivel actual de uso y entendimiento de Inteligencia Artificial</li>
+                    <li>2 sesiones de capacitación (3 horas en total):
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>IA Convencional: conceptos, casos de uso, aplicaciones prácticas y oportunidades de aplicación en TDM - 1.5 horas</li>
+                            <li>IA Generativa: fundamentos, herramientas clave, potencial de impacto y oportunidades de aplicación en TDM - 1.5 horas</li>
+                        </ul>
+                    </li>
+                    <li>2 talleres prácticos de IA Generativa en el Día a Día:
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>Un taller con la Alta Dirección y un taller con Mandos Medios</li>
+                            <li>Duración: 1.5 horas cada uno</li>
+                        </ul>
+                    </li>
+                    <li>2 talleres prácticos de uso de IA Generativa para explorar/desarrollar oportunidades de Inteligencia Artificial
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>Un taller con la Alta Dirección y un taller con Mandos Medios</li>
+                            <li>Duración: 2 horas cada uno</li>
+                        </ul>
+                    </li>
+                    <li>Entregables al finalizar el proyecto:
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>Excel con las oportunidades de aplicación de IA identificadas</li>
+                            <li>Informe de diagnóstico de madurez en IA</li>
+                            <li>Material utilizado en la capacitación y taller práctico</li>
+                        </ul>
+                    </li>
+                    <li>Requerirá que TDM habilite licencias de ChatGPT para los participantes</li>
+                </ul>
+            </aside>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+                <div class="flex items-center space-x-4 -ml-4">
+                    <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                    <p class="text-xs text-gray-400">Diapositiva de Objetivos y Alcance.</p>
+                </div>
+                <p class="text-sm text-gray-400">16</p>
+            </footer>
+        </section>
+
+    <!-- DIAPOSITIVA 17: NIVELES DE CONOCIMIENTO -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">El conocimiento y aplicación en IA Generativa es un proceso y el objetivo es llevar a TDM al Nivel 2 con la presente propuesta</h2>
+        </header>
+        <div class="flex-grow flex flex-col justify-center items-center text-center">
+            <h3 class="text-xl font-semibold text-gray-800 mb-8">Niveles de Conocimiento</h3>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-4 w-full">
+                <!-- Nivel 1 -->
+                <div class="flex flex-col items-center p-4 bg-blue-50 rounded-lg shadow-md">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-t-lg font-bold">Nivel 1</div>
+                    <h4 class="text-lg font-semibold text-gray-800 mt-2 mb-2">Introducción a la Inteligencia Artificial</h4>
+                    <p class="text-gray-700 text-xs">Proporciona una comprensión fundamental de la IA, con un enfoque en la IA Generativa, sus tipos, actores clave, modelos, puntos de referencia y estrategias para mantenerse relevante en el campo</p>
+                </div>
+                <!-- Nivel 2 -->
+                <div class="flex flex-col items-center p-4 bg-blue-100 rounded-lg shadow-md">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-t-lg font-bold">Nivel 2</div>
+                    <h4 class="text-lg font-semibold text-gray-800 mt-2 mb-2">IA Generativa para el Trabajo - Esencial</h4>
+                    <p class="text-gray-700 text-xs">Equipa con habilidades prácticas para usar herramientas de IA Generativa (como ChatGPT, Gemini, etc.) y en entornos profesionales, enfocándose en características, personalización, seguridad y prompts de uso general.</p>
+                </div>
+                <!-- Nivel 3 -->
+                <div class="flex flex-col items-center p-4 bg-blue-50 rounded-lg shadow-md">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-t-lg font-bold">Nivel 3</div>
+                    <h4 class="text-lg font-semibold text-gray-800 mt-2 mb-2">IA Generativa para Mi Trabajo - Avanzado</h4>
+                    <p class="text-gray-700 text-xs">Habilita para usar herramientas y técnicas avanzadas de IA Generativa para tareas sofisticadas como análisis de datos, desarrollo de MVPs y creación de dashboards, con un enfoque en Flowise y LangChain para aplicaciones especializadas.</p>
+                </div>
+                <!-- Nivel 4 -->
+                <div class="flex flex-col items-center p-4 bg-blue-100 rounded-lg shadow-md">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-t-lg font-bold">Nivel 4</div>
+                    <h4 class="text-lg font-semibold text-gray-800 mt-2 mb-2">IA Generativa para Mis Equipos de Trabajo</h4>
+                    <p class="text-gray-700 text-xs">Enseñar a automatizar flujos de trabajo utilizando NBN, arquitecturas de IA agente y el Model Context Protocol (MCP), con un enfoque en integraciones avanzadas y conexiones en tiempo real con datos externos para optimizar procesos empresariales.</p>
+                </div>
+                <!-- Nivel 5 -->
+                <div class="flex flex-col items-center p-4 bg-blue-50 rounded-lg shadow-md">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-t-lg font-bold">Nivel 5</div>
+                    <h4 class="text-lg font-semibold text-gray-800 mt-2 mb-2">Aplicaciones de IA Generativa de Valor</h4>
+                    <p class="text-gray-700 text-xs">Explora herramientas y plataformas avanzadas de IA Generativa preexistentes (como agentes computacionales) y soluciones sofisticadas para aplicaciones a escala empresarial</p>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500 mt-6">Niveles Ideales para Altos Ejecutivos<br>Se usa ChatGPT como Plataforma de Práctica</p>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Niveles de Conocimiento.</p>
+            </div>
+            <p class="text-sm text-gray-400">17</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 18: CRONOGRAMA DE FASES -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Proponemos desarrollar el Proyecto en 3 fases</h2>
+        </header>
+        <div class="flex-grow flex flex-col justify-center items-center text-center">
+            <h3 class="text-xl font-semibold text-gray-800 mb-8">Metodología Propuesta</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full">
+                <!-- Fase 1 -->
+                <div class="flex flex-col items-center">
+                    <div class="bg-blue-700 text-white px-6 py-2 rounded-lg mb-4">1 semana</div>
+                    <div class="p-6 bg-blue-50 rounded-lg shadow-md text-left w-full">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-2">1. Establecer el Punto de Partida</h4>
+                        <p class="text-gray-700 text-sm mb-4">Objetivo: Establecer el nivel de madurez de conocimiento de IA de los participantes y refinar el contenido de las capacitaciones y talleres</p>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm">
+                            <li>Entrevistas 1 a 1 para alineamiento de expectativas y contenido</li>
+                            <li>Confirmar asistentes y grupos para las capacitaciones</li>
+                            <li>Compartir y contestar encuesta de nivel actual de uso y entendimiento de Inteligencia Artificial</li>
+                            <li>Definir y validar 'Customer Journey Map', Cadena de Valor de TDM para aplicar en capacitaciones y talleres</li>
+                            <li>Preparar material de casos de uso aplicados a TDM</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Fase 2 -->
+                <div class="flex flex-col items-center">
+                    <div class="bg-blue-700 text-white px-6 py-2 rounded-lg mb-4">2 semanas</div>
+                    <div class="p-6 bg-blue-50 rounded-lg shadow-md text-left w-full">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-2">2. Desarrollar Capacitaciones y Talleres</h4>
+                        <p class="text-gray-700 text-xs mb-4">Objetivo: Alinear conceptos, incorporar conocimiento, explorar casos de uso e identificar oportunidades de aplicación de IA en el día a día en oportunidades actuales</p>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-xs">
+                            <li>2 sesiones de capacitación, una e IA Convencional y otra de IA Generativa (3 horas en total)</li>
+                            <li>2 talleres prácticos de IA Generativa en el Día a Día
+                                <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                                    <li>Separados para la Alta Dirección y Mandos Medios</li>
+                                    <li>3 horas en total</li>
+                                </ul>
+                            </li>
+                            <li>2 talleres prácticos de uso de IA Generativa para explorar/desarrollar oportunidades de Inteligencia Artificial en la Cadena de Valor y 'Customer Journey Map'
+                                <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                                    <li>Separados para la Alta Dirección y Mandos Medios</li>
+                                    <li>4 horas en total</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Fase 3 -->
+                <div class="flex flex-col items-center">
+                    <div class="bg-green-700 text-white px-6 py-2 rounded-lg mb-4">1 semana</div>
+                    <div class="p-6 bg-green-50 rounded-lg shadow-md text-left w-full">
+                        <h4 class="text-xl font-semibold text-gray-800 mb-2">3. Presentar de Oportunidades y Próximos Pasos</h4>
+                        <p class="text-gray-700 text-sm mb-4">Objetivo: Revisar oportunidades y definir plan de acción</p>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm">
+                            <li>Presentación de las oportunidades identificadas</li>
+                            <li>Definir próximos pasos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Cronograma de Fases.</p>
+            </div>
+            <p class="text-sm text-gray-400">18</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 19: ESTRUCTURA DE TALLERES -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Trabajaremos con dos grupo en capacitaciones y talleres híbridos con fuerte base presencial</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Asistentes a los Talleres</h3>
+                <p class="text-gray-700 text-base mb-4">Formato de Taller: Híbrido</p>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>Alta Dirección (~ 20-25 personas)
+                        <ul class="list-circle list-outside pl-6 ml-4 space-y-1">
+                            <li>Directores Ejecutivos</li>
+                            <li>Vicepresidencia</li>
+                            <li>C-Level</li>
+                            <li>CEOs de Países</li>
+                        </ul>
+                    </li>
+                    <li>Mandos Medios (~ 20-25 personas)</li>
+                </ul>
+            </article>
+            <aside class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Estructura de Capacitaciones y Talleres (Presencial + Online)</h3>
+                <div class="relative flex flex-col items-center w-full py-4">
+                    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-blue-300"></div>
+                    
+                    <!-- Día 1 -->
+                    <div class="flex items-center w-full mb-6">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-blue-700 text-white px-4 py-2 rounded-lg inline-block">IA 1<br>1.5 h</div>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <p class="text-gray-700 text-base">Inteligencia Artificial Convencional</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center w-full mb-6">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-blue-700 text-white px-4 py-2 rounded-lg inline-block">IA 2<br>1.5 h</div>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <p class="text-gray-700 text-base">Inteligencia Artificial Generativa</p>
+                        </div>
+                    </div>
+                    <p class="absolute right-0 top-1/2 transform -translate-y-1/2 text-gray-500 text-sm">10 horas</p>
+
+                    <!-- Día 2 -->
+                    <div class="flex items-center w-full mb-6">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-blue-700 text-white px-4 py-2 rounded-lg inline-block">Taller 1A<br>1.5 h</div>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <p class="text-gray-700 text-base">Aplicación de IA-Gen en mi trabajo<br>Grupo: Alta Dirección</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center w-full mb-6">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-blue-700 text-white px-4 py-2 rounded-lg inline-block">Taller 1B<br>1.5 h</div>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <p class="text-gray-700 text-base">Aplicación de IA-Gen en mi trabajo<br>Grupo: Mandos Medios</p>
+                        </div>
+                    </div>
+
+                    <!-- Día 3 -->
+                    <div class="flex items-center w-full mb-6">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-blue-700 text-white px-4 py-2 rounded-lg inline-block">Taller 2A<br>2 h</div>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <p class="text-gray-700 text-base">IA-Gen en Oportunidades Potenciales<br>Grupo: Alta Dirección</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center w-full">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-blue-700 text-white px-4 py-2 rounded-lg inline-block">Taller 2B<br>2 h</div>
+                        </div>
+                        <div class="w-8 h-8 bg-blue-700 rounded-full absolute left-1/2 transform -translate-x-1/2 -ml-4"></div>
+                        <div class="w-1/2 pl-8 text-left">
+                            <p class="text-gray-700 text-base">IA-Gen en Oportunidades Potenciales<br>Grupo: Mandos Medios</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center space-x-4 mt-4">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-lg">Capacitación Todos Juntos</div>
+                    <div class="bg-blue-500 text-white px-4 py-2 rounded-lg">Capacitación por Grupo</div>
+                </div>
+            </aside>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Estructura de Talleres.</p>
+            </div>
+            <p class="text-sm text-gray-400">19</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 20: EJEMPLOS DE CASOS DE USO -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Algunos casos de uso que se podrían compartir en los Talleres</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">IA Convencional</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>Mantenimiento Predictivo con IA para Equipos en Proyectos Mineros: ML combinado con sensores IoT para analizar datos en tiempo real (vibraciones, temperatura, uso) y predecir fallos</li>
+                    <li>Gestión de Proyectos con IA para Coordinación Transfronteriza: Plataformas de gestión de proyectos impulsadas por IA para predecir retrasos, optimizar recursos y generar cronogramas dinámicos</li>
+                    <li>Seguridad Laboral con Visión Artificial: Sistemas de visión artificial para monitorear sitios en tiempo real, detectando comportamientos inseguros o anomalías</li>
+                    <li>Control de Calidad con IA para Materiales de Construcción: Visión artificial y algoritmos de ML para analizar imágenes de materiales y detectar defectos (como grietas o irregularidades)</li>
+                </ul>
+            </article>
+            <aside class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">IA Generativa</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>Optimización de Diseño con IA Generativa para Proyectos de Infraestructura: La IA propone opciones optimizadas que cumplen con especificaciones técnicas y normativas</li>
+                    <li>Simulación de Escenarios de Proyecto: Simular múltiples escenarios de proyecto, generando cronogramas, recursos y planes de mitigación de riesgos basados en datos históricos y variables como clima, disponibilidad de materiales y normativas.</li>
+                    <li>Generación de Propuestas Técnicas: Redactar borradores de propuestas técnicas, basándose en datos de proyectos previos, requisitos del cliente y normativas locales</li>
+                    <li>Diseño de Materiales Personalizados con IA Generativa: Diseñar materiales personalizados, generando especificaciones óptimas para geomallas o tuberías GRP basadas en datos de suelo, resistencia requerida y costos. La IA puede simular el rendimiento de materiales bajo diferentes condiciones.</li>
+                </ul>
+            </aside>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Casos de Uso.</p>
+            </div>
+            <p class="text-sm text-gray-400">20</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 21: SESIONES DE CAPACITACIÓN DETALLADAS -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Tendremos 2 sesiones de capacitación y 4 Talleres en total, dirigidos a la Alta Dirección y Mandos Medios</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Sesiones Generales de Capacitación</h3>
+                <p class="text-gray-700 text-base mb-4">Cada Sesión de 1.5 horas</p>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="p-4 bg-blue-50 rounded-lg shadow-md">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">IA Convencional</h4>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm">
+                            <li>Conceptos</li>
+                            <li>Casos de uso</li>
+                            <li>Aplicaciones prácticas</li>
+                            <li>Oportunidades de aplicación en TDM</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-blue-50 rounded-lg shadow-md">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">IA Generativa</h4>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm">
+                            <li>Fundamentos y Herramientas clave</li>
+                            <li>Potencial de impacto</li>
+                            <li>Ingeniería de Prompts</li>
+                            <li>Casos de uso específicos (productividad, pensamiento estratégico e innovación).</li>
+                            <li>Oportunidades de aplicación en TDM</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <aside class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Sesión Específica – Teórica / Práctica</h3>
+                <p class="text-gray-700 text-base mb-4">Sesión de 4 horas</p>
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="p-4 bg-blue-50 rounded-lg shadow-md">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Aplicación de "IA Generativa en mi Trabajo"</h4>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm">
+                            <li>Mejora de la productividad ejecutiva (redacción, resúmenes, preparación de reuniones y gestión administrativa)</li>
+                            <li>Apoyo al pensamiento estratégico (analizar datos, simular escenarios, evaluar riesgos y producir contenido</li>
+                            <li>Fomento de la innovación (ideación asistida, prototipado rápido y validación de ideas)</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-blue-50 rounded-lg shadow-md">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-2">Aplicación de "IA en mi Negocio"</h4>
+                        <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm">
+                            <li>Revisión breve de oportunidades identificadas</li>
+                            <li>Taller Práctico de uso de IA Generativa para abordar Oportunidades de IA</li>
+                            <li>Presentación de Resultados por Grupos</li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Sesiones de Capacitación.</p>
+            </div>
+            <p class="text-sm text-gray-400">21</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 22: BENEFICIOS CUANTITATIVOS Y CUALITATIVOS -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Importantes beneficios cuantitativos y cualitativos para tu empresa</h2>
+        </header>
+        <div class="flex-grow flex flex-col justify-center">
+            <ul class="list-disc list-outside pl-6 text-gray-700 space-y-4 text-lg">
+                <li>Desarrollo de capacidades digitales y colaboración transversal
+                    <ul class="list-circle list-outside pl-6 ml-4 space-y-1 text-base">
+                        <li>Uso de IA como herramienta común entre áreas (negocios, operaciones, soporte).</li>
+                        <li>Fomento de trabajo colaborativo en torno a soluciones inteligentes y automatizadas.</li>
+                    </ul>
+                </li>
+                <li>Adopción activa de herramientas de IA en procesos reales
+                    <ul class="list-circle list-outside pl-6 ml-4 space-y-1 text-base">
+                        <li>Interiorización del uso práctico de IA en el día a día (comunicación, análisis, innovación).</li>
+                        <li>Evolución de habilidades digitales del personal, alineadas con tendencias tecnológicas actuales.</li>
+                    </ul>
+                </li>
+                <li>Impulso a la transformación digital y la innovación continua
+                    <ul class="list-circle list-outside pl-6 ml-4 space-y-1 text-base">
+                        <li>Primer paso concreto hacia una cultura organizacional orientada a la experimentación y adopción de nuevas tecnologías.</li>
+                        <li>Generación de casos reales de aplicación que actúan como referentes internos para el cambio.</li>
+                    </ul>
+                </li>
+                <li>Mejora de la eficiencia y retorno económico
+                    <ul class="list-circle list-outside pl-6 ml-4 space-y-1 text-base">
+                        <li>Reducción de tiempos en tareas repetitivas y operativas mediante IA Generativa.</li>
+                        <li>Identificación de oportunidades de optimización que pueden traducirse en ahorros y mejoras del VPN</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Beneficios.</p>
+            </div>
+            <p class="text-sm text-gray-400">22</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 23: PERFIL EJECUTIVO -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Hugo Alegre – CEO Director</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 md:grid-cols-2 gap-8">
+            <aside class="flex flex-col items-center text-center">
+                <img src="https://placehold.co/150x150/cccccc/000000?text=Foto+Hugo" alt="Foto de Hugo Alegre" class="rounded-full w-36 h-36 object-cover mb-4">
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Especialidades</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                    <li>Estrategia</li>
+                    <li>M&A</li>
+                    <li>Operaciones</li>
+                    <li>Compras</li>
+                    <li>Tecnología</li>
+                </ul>
+                <h3 class="text-xl font-semibold text-gray-800 mt-4 mb-2">Educación</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                    <li>PhD (candidato) - Universidad de Piura</li>
+                    <li>MBA - IESE – Universidad de Navarra</li>
+                    <li>Ingeniero Industrial – PUCP</li>
+                </ul>
+            </aside>
+            <article class="flex flex-col">
+                <p class="text-gray-700 text-sm mb-4">
+                    Fundador y Director de Real Time Management (RTM). Consultor con 30 años de experiencia profesional, de los cuales más de 20 ha estado vinculado a la consultoría estratégica de negocios, operaciones y tecnología, tanto en el Perú como en el extranjero, asesorando a empresas líderes tanto en los sectores de: Industria, Servicios, Consumo, Construcción, Minería, Agricultura, Turismo, Pesca, Retail, Logística, Energía, Finanzas, Medios y Telecomunicaciones
+                </p>
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Experiencia relevante</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-sm">
+                    <li>Las áreas cubiertas han sido: estrategia, organización y procesos, operaciones y tecnología, tanto en la parte conceptual como en la implementación. Con una vasta experiencia en la evaluación, conducción y materialización de proyectos complejos</li>
+                    <li>Fundador de InCapital, grupo de inversionistas ángeles, que promueven el desarrollo de nuevos emprendimientos y empresas sociales. Fundador de la Asociación Tendiendo Puentes de apoyo a las comunidades amazónicas. Director de Pachamama Raymi, fuente de iniciativas para la superación de la pobreza en los andes</li>
+                    <li>Paralelamente desempeña actividades académicas en el PAD de la Universidad de Piura donde es Profesor de Dirección General, Transformación Digital y Realidad Nacional</li>
+                    <li>Anteriormente trabajó con Europraxis Consulting, fue director de Booz-Allen & Hamilton en Perú, Gerente de Planeación y Desarrollo de Embotelladora Latinoamericana, y consultor senior en The Boston Consulting Group.</li>
+                </ul>
+            </article>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Perfil Ejecutivo.</p>
+            </div>
+            <p class="text-sm text-gray-400">23</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 24: PROPUESTA DE VALOR -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">En RTM no solo acompañamos a las empresas en su transformación digital, sino que las impulsamos para generar impacto real</h2>
+        </header>
+        <div class="flex-grow flex flex-col justify-center">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex items-start space-x-4">
+                    <img src="https://placehold.co/40x40/000000/FFFFFF?text=Icon1" alt="Icono" class="w-10 h-10 mt-1">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Entendemos el Negocio, no solo la Tecnología</h3>
+                        <p class="text-gray-700 text-base">Somos una firma de consultoría de negocios con más de 20 años de experiencia. Trabajamos junto a directorios, CEOs y equipos operativos para alinear la tecnología con la estrategia y las prioridades reales del negocio</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <img src="https://placehold.co/40x40/000000/FFFFFF?text=Icon2" alt="Icono" class="w-10 h-10 mt-1">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Visión integral y enfoque probado</h3>
+                        <p class="text-gray-700 text-base">Nuestro Modelo 4x4 considera no solo la tecnología, sino también los datos, los procesos de negocio y –sobre todo– las personas. No aplicamos soluciones genéricas: adaptamos cada propuesta a la realidad y madurez digital de nuestros clientes.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <img src="https://placehold.co/40x40/000000/FFFFFF?text=Icon3" alt="Icono" class="w-10 h-10 mt-1">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Conocemos a TDM y su Negocio</h3>
+                        <p class="text-gray-700 text-base">Hemos acompañado con éxito en proyectos anterior. Además, nuestro CEO ha sido director de TDM por mucho años</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <img src="https://placehold.co/40x40/000000/FFFFFF?text=Icon4" alt="Icono" class="w-10 h-10 mt-1">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Metodología práctica y accionable</h3>
+                        <p class="text-gray-700 text-base">Nuestro enfoque combina visión estratégica, agilidad en la ejecución y entrega de resultados desde etapas tempranas. Desde el mindset hasta la implementación de pilotos y el despliegue organizacional, sabemos cómo hacerlo realidad.</p>
+                    </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <img src="https://placehold.co/40x40/000000/FFFFFF?text=Icon5" alt="Icono" class="w-10 h-10 mt-1">
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Equipo senior y flexible</h3>
+                        <p class="text-gray-700 text-base">Contamos con un equipo de alto nivel, consultores asociados con experiencia internacional y alianzas con empresas líderes en tecnología y estrategia, permitiéndonos ofrecer soluciones "llave en mano", si así lo requiere el cliente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Propuesta de Valor.</p>
+            </div>
+            <p class="text-sm text-gray-400">24</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 25: EQUIPO EXTENDIDO -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">Con un Equipo sólido de profesionales de altísimo nivel</h2>
+        </header>
+        <div class="flex-grow flex flex-col justify-center items-center text-center">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full">
+                <!-- Perfil 1 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Hugo Alegre - CEO</h3>
+                    <p class="text-blue-700 text-base mb-2">Socio</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>MBA IESE, Candidato a PhD Gobierno Organizaciones PAD</li>
+                        <li>Director de Booz Allen & Hamilton</li>
+                        <li>Consultor de Boston Consulting Group</li>
+                        <li>Expertise: Estrategia, Operaciones y Tecnología</li>
+                    </ul>
+                </div>
+                <!-- Perfil 2 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Antonio Cueto - Socio</h3>
+                    <p class="text-blue-700 text-base mb-2">Socio</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>Master en Gestión Finanzas, HEC de París</li>
+                        <li>Gerente General de Infraestructura, AENZA</li>
+                        <li>Director Ejecutivo, UNNA Infraestructura y NORVIAL SA</li>
+                        <li>Expertise: Operaciones, Estrategia, Gestión de CAPEX</li>
+                    </ul>
+                </div>
+                <!-- Perfil 3 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Alonso Pérez Luna - Socio</h3>
+                    <p class="text-blue-700 text-base mb-2">Socio</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>M.Sc. en Investigación de Operaciones Technion – Israel</li>
+                        <li>Más de 30 años de experiencia como Ejecutivo en IBM y Kyndryl en diversas líneas de negocio: IA, Cloud, Software, Outsourcing</li>
+                        <li>Expertise: Desarrollo de Negocios y Tecnología</li>
+                    </ul>
+                </div>
+                <!-- Perfil 4 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Alfredo Cavazos - Socio México</h3>
+                    <p class="text-blue-700 text-base mb-2">Socio México</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>MBA - Texas McCombs School of Business</li>
+                        <li>Lecturer - Tecnológico de Monterrey</li>
+                        <li>Senior, Advisor, Planning & Finance - Grupo Antana</li>
+                        <li>Expertise: Estrategia, Inteligencia y Finanzas</li>
+                    </ul>
+                </div>
+                <!-- Perfil 5 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Rosalía Tarri - Gerente de Proyecto Asociado</h3>
+                    <p class="text-blue-700 text-base mb-2">Gerente de Proyecto Asociado</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>Ingeniera Industrial – Universidad de Lima</li>
+                        <li>Gerente de Planeamiento y Control en Pacífico Salud</li>
+                        <li>Gerente de Plan. Comercial en Pacífico Seguros Generales</li>
+                        <li>Gerente de TI y G. de Proyectos de TI en Grupo Hochschild</li>
+                        <li>Expertise: Proyectos de Transformación, Negocio, Tecnología, Innovación y Eficiencia. Planeamiento Estratégico y de Gestión.</li>
+                    </ul>
+                </div>
+                <!-- Perfil 6 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Juan Miguel Jiménez P. - Gerente de Proyectos Senior</h3>
+                    <p class="text-blue-700 text-base mb-2">Gerente de Proyectos Senior</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>Master en Business Intelligence en la Universidad de Barcelona</li>
+                        <li>Product Owner & Scrum Master</li>
+                        <li>Más de 10 años de experiencia como consultor en diversas industrias</li>
+                        <li>Expertise: Estrategia, Operaciones y Tecnología</li>
+                    </ul>
+                </div>
+                <!-- Perfil 7 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Juan Incháustegui - Expert Advisor</h3>
+                    <p class="text-blue-700 text-base mb-2">Expert Advisor</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>MBA UT Austin, Standford Executive Program</li>
+                        <li>Gerente General ASB Bank Panamá y Gerente de Administración de Riesgos BCP</li>
+                        <li>Expertise: Banca y Finanzas Corporativas, Proyectos de Transformación, Gestión del Riesgo</li>
+                    </ul>
+                </div>
+                <!-- Perfil 8 -->
+                <div class="flex flex-col items-center p-6 bg-blue-50 rounded-lg shadow-md">
+                    <img src="https://placehold.co/120x120/cccccc/000000?text=Foto" alt="Foto de Perfil" class="rounded-full w-24 h-24 object-cover mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-1">Francisco Cavero - Gerente de Proyectos Asociado</h3>
+                    <p class="text-blue-700 text-base mb-2">Gerente de Proyectos Asociado</p>
+                    <ul class="list-disc list-outside pl-6 text-gray-700 space-y-1 text-sm text-left">
+                        <li>Ingeniero Industrial PUCP, PMP</li>
+                        <li>Gerente General Blue Star Energy Perú y Globant Perú,</li>
+                        <li>Gerente de Division Proyectos GMD</li>
+                        <li>Expertise: Tecnología, Project Management, Agilidad</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Equipo Extendido.</p>
+            </div>
+            <p class="text-sm text-gray-400">25</p>
+        </footer>
+    </section>
+
+    <!-- DIAPOSITIVA 26: CONCEPTOS DE IA (VARIACIÓN) -->
+    <section class="slide flex-col px-6 pt-8 pb-1 sm:px-10 sm:pt-10 sm:pb-2 bg-white rounded-xl">
+        <header>
+            <h2 class="text-[28px] text-[#195ecd] mb-8">La Inteligencia Artificial: una evolución en la forma de pensar, decidir y operar en las empresas y la sociedad (Variación)</h2>
+        </header>
+        <div class="flex-grow grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Impulsada por el avance de nuevas capacidades tecnológicas</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>La IA ha pasado de ser una promesa futura a una realidad transformadora gracias al desarrollo de:</li>
+                    <ul class="list-none ml-4 space-y-2">
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=AI" alt="Icono AI" class="inline-block mr-2 w-8 h-8">Algoritmos más potentes</li>
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=Data" alt="Icono Data" class="inline-block mr-2 w-8 h-8">Crecimiento exponencial de los datos (big data)</li>
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=GPU" alt="Icono GPU" class="inline-block mr-2 w-8 h-8">Aumento en la capacidad de cómputo (GPUs/TPUs)</li>
+                        <li><img src="https://placehold.co/20x20/000000/FFFFFF?text=Arch" alt="Icono Arquitectura" class="inline-block mr-2 w-8 h-8">Nuevas arquitecturas (redes neuronales profundas, transformers)</li>
+                    </ul>
+                </ul>
+            </article>
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Produce cambios en procesos, productos y modelos de negocios</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>Automatización inteligente: procesos más eficientes, autónomos y escalables</li>
+                    <li>Nuevas soluciones personalizadas: servicios más relevantes gracias a la analítica avanzada y modelos generativos</li>
+                    <li>Modelos disruptivos de negocio: como asistentes virtuales, recomendaciones hiperpersonalizadas, generación automática de contenido, etc.</li>
+                </ul>
+            </article>
+            <article class="flex flex-col">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">IA Convencional vs IA Generativa</h3>
+                <ul class="list-disc list-outside pl-6 text-gray-700 space-y-2 text-base">
+                    <li>IA Convencional: Analiza datos, encuentra patrones, predice resultados</li>
+                    <li>IA Generativa: Crea nuevos contenidos (texto, imagen, audio, código, etc.) a partir de datos</li>
+                    <li>Beneficios clave: Mayor creatividad, personalización y eficiencia en la generación de contenido.</li>
+                </ul>
+            </article>
+        </div>
+        <footer class="mt-auto pt-4 flex justify-between items-center">
+            <div class="flex items-center space-x-4 -ml-4">
+                <img src="https://rtm.com.pe/wp-content/uploads/2025/07/2_LOGOTIPO_RESPONSIVE.png" onerror="this.onerror=null;this.src='https://placehold.co/100x30/ffffff/000000?text=Logo';" alt="Logo de la empresa" class="h-9">
+                <p class="text-xs text-gray-400">Diapositiva de Conceptos de IA (Variación).</p>
+            </div>
+            <p class="text-sm text-gray-400">26</p>
+        </footer>
+    </section>
+
+    <!-- Controles de Navegación -->
+    <div class="w-[1280px] mx-auto mt-6 flex justify-between items-center">
+        <button id="prevBtn" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg shadow-md transition-transform transform hover:scale-105">
+            Anterior
+        </button>
+        <div id="slide-counter" class="text-gray-600 font-semibold"></div>
+        <button id="nextBtn" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg shadow-md transition-transform transform hover:scale-105">
+            Siguiente
+        </button>
+    </div>
+
+    <!-- Enlace a script.js -->
+    <script src="script.js"></script>
+
+</body>
+</html>

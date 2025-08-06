@@ -1,0 +1,31 @@
+{
+  "id": "slide_type_title",
+  "name": "Diapositiva de Título/Introducción",
+  "description": "Una diapositiva para el título principal y un subtítulo de introducción.",
+  "layout": "centered",
+  "components": [
+    {
+      "id": "title",
+      "type": "text",
+      "content": "Título de la Presentación",
+      "style": {
+        "font_size": "48px",
+        "font_weight": "bold",
+        "color": "#333"
+      },
+      "ai_prompt_hint": "El título principal de la diapositiva.",
+      "optional": false
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "content": "Subtítulo o Introducción",
+      "style": {
+        "font_size": "24px",
+        "color": "#666"
+      },
+      "ai_prompt_hint": "Un subtítulo o una breve introducción a la presentación.",
+      "optional": true
+    }
+  ]
+}
