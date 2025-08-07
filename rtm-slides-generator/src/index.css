@@ -1,0 +1,34 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 2. Estilos de tu archivo style.css */
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    background-color: #f0f4f8; /* Un fondo neutro sugerido */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+.slide {
+    width: 1280px !important;
+    height: 720px !important;
+    flex-shrink: 0;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    display: none; /* JS controlará la visibilidad */
+    position: absolute; /* Para apilar las diapositivas */
+    overflow: hidden;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.active-slide {
+    display: flex; /* O flex-col, dependiendo del layout */
+    opacity: 1;
+    z-index: 10;
+}
